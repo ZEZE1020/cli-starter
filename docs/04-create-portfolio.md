@@ -18,7 +18,7 @@ You need all of the following before starting:
 | Tool | Why | Install / sign-up |
 |------|-----|-------------------|
 | **Git** | Version control & pushing code | [git-scm.com/downloads ↗](https://git-scm.com/downloads) · Windows: [gitforwindows.org ↗](https://gitforwindows.org/) |
-| **Node.js & npm** | Running npm scripts and optional `gh-pages` deployment | [nodejs.org/en/download ↗](https://nodejs.org/en/download/) (LTS) |
+| **Node.js & npm** | Running npm scripts and optional `gh-pages` deployment | [nodejs.org/en/download ↗](https://nodejs.org/en/download/) (LTS — Long Term Support, the stable version) |
 | **GitHub account** | Hosting on GitHub Pages | [github.com/signup ↗](https://github.com/signup) |
 
 > 💡 Complete **Lessons 1–3** first — this lesson builds on those skills.
@@ -434,8 +434,24 @@ After about 60 seconds, your site is live at:
 ```bash
 # Install the gh-pages npm package
 npm install --save-dev gh-pages
+```
 
-# Add a deploy script to package.json
+Open `package.json` in your text editor, find the `"scripts"` section, and add a `deploy` line:
+
+```json
+{
+  "scripts": {
+    "deploy": "gh-pages -d ."
+  }
+}
+```
+
+> 💡 **How to open the file:** `notepad package.json` (Windows) · `open -e package.json` (Mac) · `nano package.json` (any OS terminal — save with `Ctrl+X → Y → Enter`).
+
+<details>
+<summary>⚙️ CLI alternative — add the deploy script without opening an editor</summary>
+
+```bash
 node -e "
 const fs = require('fs');
 const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'));
@@ -445,7 +461,11 @@ pkg.scripts = {
 };
 fs.writeFileSync('package.json', JSON.stringify(pkg, null, 2) + '\n');
 "
+```
 
+</details>
+
+```bash
 # Deploy!
 npm run deploy
 ```

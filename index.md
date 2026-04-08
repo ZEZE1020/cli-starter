@@ -56,7 +56,7 @@ Before you start, make sure you have these tools installed:
 |------|-----|---------|------------------|
 | **Terminal / Shell** | Built-in — search *Terminal* in Spotlight | Install **Git Bash** via [Git for Windows ↗](https://gitforwindows.org/) | Install **Termux** from [F-Droid ↗](https://f-droid.org/) (not the Play Store) |
 | **Git** | Included with Xcode Command Line Tools (`git --version` to prompt install) | Included with [Git for Windows ↗](https://gitforwindows.org/) | `pkg install git` in Termux |
-| **Node.js & npm** | [Download LTS from nodejs.org ↗](https://nodejs.org/en/download/) | [Download LTS from nodejs.org ↗](https://nodejs.org/en/download/) | `pkg install nodejs` in Termux |
+| **Node.js & npm** | [Download LTS (Long Term Support — the stable version) from nodejs.org ↗](https://nodejs.org/en/download/) | [Download LTS (Long Term Support — the stable version) from nodejs.org ↗](https://nodejs.org/en/download/) | `pkg install nodejs` in Termux |
 | **GitHub account** | [Sign up free at github.com ↗](https://github.com/signup) | [Sign up free at github.com ↗](https://github.com/signup) | [Sign up free at github.com ↗](https://github.com/signup) |
 
 > 💡 **Not sure if something is already installed?** Open your terminal and run `git --version`, `node -v`, and `npm -v`. If a version number appears, you're good to go!

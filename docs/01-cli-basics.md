@@ -20,7 +20,7 @@ Make sure you have the following ready before starting this lesson:
 | **Terminal** *(Mac)* | Built-in. Press **⌘ Space**, type *Terminal*, press **Return**. |
 | **Git Bash** *(Windows)* | Download and install **Git for Windows** from **[gitforwindows.org ↗](https://gitforwindows.org/)**, which bundles Git Bash. |
 | **GitHub account** *(for later lessons)* | Create a free account at **[github.com/signup ↗](https://github.com/signup)**. |
-| **Node.js & npm** *(for Lesson 3+)* | Download the LTS release from **[nodejs.org/en/download ↗](https://nodejs.org/en/download/)**. |
+| **Node.js & npm** *(for Lesson 3+)* | Download the LTS (Long Term Support — the stable version) release from **[nodejs.org/en/download ↗](https://nodejs.org/en/download/)**. |
 
 > 💡 **Windows users:** This course uses **Git Bash**, not Command Prompt (`cmd`) or PowerShell. Make sure Git Bash is installed before continuing.
 
@@ -49,7 +49,7 @@ Why bother?
 
 *Alternatively:* Applications → Utilities → Terminal
 
-**Recommended upgrade:** Install [iTerm2](https://iterm2.com/) for extra features (tabs, split panes, themes).
+**Optional upgrade (skip for now):** [iTerm2](https://iterm2.com/) adds extra features like tabs, split panes, and themes. You don't need it to complete this course — come back to it once you're comfortable with the basics.
 
 ---
 
