@@ -18,7 +18,7 @@ Make sure these are installed before continuing:
 | Tool | Check command | Install link |
 |------|---------------|--------------|
 | **Git** | `git --version` | [git-scm.com/downloads ↗](https://git-scm.com/downloads) · Windows: [gitforwindows.org ↗](https://gitforwindows.org/) |
-| **Node.js & npm** | `node -v && npm -v` | [nodejs.org/en/download ↗](https://nodejs.org/en/download/) (choose the **LTS** release) |
+| **Node.js & npm** | `node -v && npm -v` | [nodejs.org/en/download ↗](https://nodejs.org/en/download/) (choose the **LTS** — Long Term Support — release) |
 
 ```bash
 # Verify both are available
@@ -42,8 +42,9 @@ The first time you use Git, tell it who you are. This info is attached to every 
 git config --global user.name "Your Name"
 git config --global user.email "you@example.com"
 
-# Set VS Code as the default editor (optional but recommended)
-git config --global core.editor "code --wait"
+# Set your default editor for Git commit messages (pick one):
+git config --global core.editor "nano"          # nano — works everywhere, no extra install
+# git config --global core.editor "code --wait" # VS Code — only if you have it installed
 
 # Verify your config
 git config --list
@@ -94,7 +95,9 @@ Before adding any files, tell Git what to *ignore* (e.g., `node_modules`, OS fil
 touch .gitignore
 ```
 
-Open it in a text editor and add:
+Open it in your text editor and add the content below.
+
+> 💡 **From the terminal:** Run `nano .gitignore` (or `code .gitignore` if you have VS Code) to open the file, paste or type the content, then save and exit (`Ctrl+X → Y → Enter` in nano).
 
 ```
 # Dependencies
@@ -187,7 +190,7 @@ Notice that:
 
 ## Part 7 — Add npm Scripts
 
-Open `package.json` and update the `"scripts"` section:
+Open `package.json` in your text editor and update the `"scripts"` section:
 
 ```json
 {
@@ -199,7 +202,10 @@ Open `package.json` and update the `"scripts"` section:
 }
 ```
 
-Or do it from the CLI using `node` to update the JSON:
+> 💡 **From the terminal:** Run `nano package.json` to edit the file directly. Use the arrow keys to find the `"scripts"` section, make your changes, then save with `Ctrl+X → Y → Enter`.
+
+<details>
+<summary>⚙️ CLI alternative — update package.json without opening an editor</summary>
 
 ```bash
 node -e "
@@ -213,6 +219,8 @@ pkg.scripts = {
 fs.writeFileSync('package.json', JSON.stringify(pkg, null, 2) + '\n');
 "
 ```
+
+</details>
 
 Run a script:
 
