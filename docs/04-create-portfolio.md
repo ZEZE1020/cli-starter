@@ -446,7 +446,7 @@ Open `package.json` in your text editor, find the `"scripts"` section, and add a
 }
 ```
 
-> 💡 **From the terminal:** Run `nano package.json` to edit the file. Add `"deploy": "gh-pages -d ."` inside the existing `"scripts"` block, then save with `Ctrl+X → Y → Enter`.
+> 💡 **How to open the file:** `notepad package.json` (Windows) · `open -e package.json` (Mac) · `nano package.json` (any OS terminal — save with `Ctrl+X → Y → Enter`).
 
 <details>
 <summary>⚙️ CLI alternative — add the deploy script without opening an editor</summary>

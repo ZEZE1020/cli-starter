@@ -42,13 +42,18 @@ The first time you use Git, tell it who you are. This info is attached to every 
 git config --global user.name "Your Name"
 git config --global user.email "you@example.com"
 
-# Set your default editor for Git commit messages (pick one):
-git config --global core.editor "nano"          # nano — works everywhere, no extra install
-# git config --global core.editor "code --wait" # VS Code — only if you have it installed
-
 # Verify your config
 git config --list
 ```
+
+> 💡 **Setting a default editor for Git (optional):** This course always uses `git commit -m "your message"`, so Git will never automatically open an editor and you can skip this step. If you want one set anyway, pick the line that matches your setup:
+>
+> ```bash
+> git config --global core.editor "notepad"       # Windows — opens Notepad
+> git config --global core.editor "open -e -W -n" # Mac — opens TextEdit
+> git config --global core.editor "nano"          # Any OS terminal — no extra install needed
+> # git config --global core.editor "code --wait" # VS Code — only if already installed
+> ```
 
 ---
 
@@ -97,7 +102,19 @@ touch .gitignore
 
 Open it in your text editor and add the content below.
 
-> 💡 **From the terminal:** Run `nano .gitignore` (or `code .gitignore` if you have VS Code) to open the file, paste or type the content, then save and exit (`Ctrl+X → Y → Enter` in nano).
+> 💡 **How to open and edit the file:**
+> - **Windows:** `notepad .gitignore` — opens in the familiar Notepad app
+> - **Mac:** `open -e .gitignore` — opens in TextEdit
+> - **Any OS (terminal):** `nano .gitignore` — a terminal text editor (see the nano quick reference below)
+
+> **🖊️ nano quick reference** *(needed only when using `nano` commands in this course)*
+>
+> | What you want to do | Keys to press |
+> |---------------------|---------------|
+> | Save the file | `Ctrl+O` then `Enter` |
+> | Save and exit | `Ctrl+X` → press `Y` → press `Enter` |
+> | Exit without saving | `Ctrl+X` → press `N` |
+> | Cancel current action | `Ctrl+C` |
 
 ```
 # Dependencies
@@ -202,7 +219,7 @@ Open `package.json` in your text editor and update the `"scripts"` section:
 }
 ```
 
-> 💡 **From the terminal:** Run `nano package.json` to edit the file directly. Use the arrow keys to find the `"scripts"` section, make your changes, then save with `Ctrl+X → Y → Enter`.
+> 💡 **How to open the file:** `notepad package.json` (Windows) · `open -e package.json` (Mac) · `nano package.json` (any OS terminal — see the [nano quick reference](#-nano-quick-reference-needed-only-when-using-nano-commands-in-this-course) in Part 4 of this lesson).
 
 <details>
 <summary>⚙️ CLI alternative — update package.json without opening an editor</summary>
